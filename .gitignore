@@ -1,0 +1,12 @@
+# Python virtual environment
+stock-ai-backend/venv/
+stock-ai-backend/__pycache__/
+*.pyc
+.env
+
+# Node modules
+stock-ai-frontend/node_modules/
+stock-ai-frontend/build/
+
+# System files
+.DS_Store

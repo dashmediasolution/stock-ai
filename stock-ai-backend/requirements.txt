@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+yfinance
+pandas
+numpy
+tensorflow
+scikit-learn
+pyotp
+python-dotenv
+pycryptodome
+smartapi-python
